@@ -1,0 +1,10 @@
+{
+  "box_password": "votre-mot-de-passe-box",
+  "name": "Nom Prénom",
+  "street": "Rue de l'Exemple 1",
+  "npa_city": "2000 Neuchatel",
+  "canton": "NE",
+  "email": "vous@example.ch",
+  "telecom_operator": "Swisscom",
+  "own_number": "032......."
+}
