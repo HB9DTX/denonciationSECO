@@ -1,5 +1,7 @@
 config.json
 debug/
+.browser_profile/
+.claude/
 
 # Python
 __pycache__/
